@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">CinemaSgv</string>
+    <string name="voucher_handoi">Hạn đổi: %1$s - %2$s</string>
+    <string name="voucher_gia_tri">Nhận ngay Voucher %1$s VNĐ chỉ với %2$s điểm CGV</string>
+    <string name="quay_lai">Quay lại</string>
+</resources>

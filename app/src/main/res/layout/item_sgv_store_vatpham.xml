@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <ImageView
+        android:id="@+id/img_sgv_store_sanpham"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:src="@drawable/img_san_pham"
+        android:scaleType="fitXY"/>
+    <TextView
+        android:id="@+id/tb_sgv_store_tensanpham"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BOTTLE_MARIO CB 2026"
+        android:textStyle="bold"
+        android:textSize="20sp"/>
+    <TextView
+        android:id="@+id/tb_sgv_store_giasanpham"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="199.000d"
+        android:textSize="20sp"
+        android:textColor="#F63D24"
+        android:layout_marginTop="10dp"/>
+</LinearLayout>

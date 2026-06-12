@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <color name="black">#FF000000</color>
+
+    <color name="color_background">#0F172A</color>
+    <color name="color_surface">#1E293B</color>
+    <color name="color_bg_spinner">#6408E9</color>
+    <color name="color_primary">#D4AF37</color>
+    <color name="color_primary_dark">#B8860B</color>
+    <color name="color_text_primary">#F8FAFC</color>
+    <color name="color_text_secondary">#CBD5E1</color>
+    <color name="color_border">#334155</color>
+
+    <color name="color_transparent">#00000000</color>
+    <color name="colorPrimary">#FF5722</color>
+    <color name="colorPrimaryDark">#E64A19</color>
+    <color name="colorAccent">#FF5722</color>
+    <color name="cam">#F44336</color>
+    <color name="seat_available_bg">#333333</color>
+
+    <color name="seat_vip_bg">#29405E</color>
+    <color name="seat_booked_bg">#1A1A1A</color>
+    <color name="seat_selected_bg">#FFFFFF</color>
+    <color name="seat_selected_text">#000000</color>
+    <color name="primary_orange">#FF5722</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="cinema_bg">#101011</color>
+    <color name="cinema_surface">#1E1E20</color>
+    <color name="cinema_surface_2">#252527</color>
+    <color name="cinema_primary">#FFAAA0</color>
+    <color name="cinema_primary_dark">#8D1717</color>
+
+    <color name="seat_available">#3B3B3D</color>
+    <color name="seat_available_stroke">#4A4A4D</color>
+    <color name="seat_available_text">#D8D8D8</color>
+    <color name="seat_vip">#171717</color>
+    <color name="seat_vip_stroke">#C9A227</color>
+    <color name="seat_vip_text">#D8B93B</color>
+    <color name="seat_couple">#271B2F</color>
+    <color name="seat_couple_stroke">#FF8FB3</color>
+    <color name="seat_couple_text">#FFD3E0</color>
+    <color name="seat_selected">#A21616</color>
+    <color name="seat_selected_stroke">#FFD3D3</color>
+    <color name="seat_booked">#252525</color>
+    <color name="seat_booked_stroke">#303030</color>
+    <color name="seat_booked_text">#555555</color>
+    <color name="seat_hold">#6E4C13</color>
+    <color name="seat_hold_stroke">#D7A12C</color>
+
+    <color name="admin_bg">#0D0A18</color>
+    <color name="admin_toolbar">#17102B</color>
+    <color name="admin_card">#181226</color>
+    <color name="admin_bottom">#17102B</color>
+
+    <color name="admin_primary">#4702F8</color>
+    <color name="admin_primary_soft">#C8B6FF</color>
+    <color name="admin_primary_dark">#24104A</color>
+
+    <color name="admin_text_primary">#FFFFFF</color>
+    <color name="admin_text_secondary">#AFA7C8</color>
+    <color name="admin_text_hint">#7F7896</color>
+
+    <color name="admin_stroke">#33235C</color>
+    <color name="admin_stroke_light">#4D3A7A</color>
+
+    <color name="admin_seat_empty">#3A314D</color>
+    <color name="admin_seat_empty_text">#AFA7C8</color>
+
+    <color name="admin_seat_normal">#4702F8</color>
+    <color name="admin_seat_normal_text">#FFFFFF</color>
+
+    <color name="admin_seat_vip">#8F6BFF</color>
+    <color name="admin_seat_vip_stroke">#C8B6FF</color>
+    <color name="admin_seat_vip_text">#FFFFFF</color>
+
+    <color name="admin_seat_couple">#C8B6FF</color>
+    <color name="admin_seat_couple_text">#17102B</color>
+</resources>

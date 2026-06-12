@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2A3131"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:orientation="horizontal"
+        android:paddingStart="40dp"
+        android:paddingTop="15dp"
+        android:paddingEnd="40dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/ivAnhUser"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/person" />
+
+            <TextView
+                android:id="@+id/tvTenUser"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="unknown"
+                android:textAllCaps="true"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/white" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="#2A3131"
+        android:gravity="center"
+        android:text="Chức năng quản lí"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        android:textSize="22sp" />
+
+    <TextView
+        android:layout_width="200dp"
+        android:layout_height="1dp"
+        android:layout_gravity="center"
+        android:background="@color/white" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnTrangChu"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/home"
+            android:text="Trang chủ" />
+
+        <Button
+            android:id="@+id/btnTaiKhoan"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/person"
+            android:text="Tài khoản" />
+
+        <Button
+            android:id="@+id/btnPhim"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/movie"
+            android:text="Phim" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal">
+
+
+        <Button
+            android:id="@+id/btnSanPham"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/outline_shopping_bag_speed_24"
+            android:text="Sản phẩm" />
+
+        <Button
+            android:id="@+id/btnVe"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/confirmation_number"
+            android:text="Vé" />
+
+        <Button
+            android:id="@+id/btnVoucher"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/outline_person_celebrate_24"
+            android:text="Voucher" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnThongKe"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/outline_bar_chart_4_bars_24"
+            android:text="Thống kê" />
+
+        <Button
+            android:id="@+id/btnLichChieu"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/list_alt_add_24"
+            android:text="Lịch chiếu" />
+
+        <Button
+            android:id="@+id/btnCumRap"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/movie_edit_24"
+            android:text="Cụm rạp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnNews"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/baseline_newspaper_24"
+            android:text="Tin tức" />
+
+        <Button
+            android:id="@+id/btnHoTro"
+            style="@style/Nav_header_buttons"
+            android:drawableTop="@drawable/support_agent_24"
+            android:text="Hỗ trợ" />
+
+        <Button style="@style/Nav_header_buttons" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/white" />
+
+    <Button
+        android:id="@+id/btnDangXuat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#2A3131"
+        android:text="Đăng xuất"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/white" />
+</LinearLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="160dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_marginEnd="8dp"
+    android:background="@drawable/bg_rounded_2">
+
+    <ImageView
+        android:id="@+id/imgItemSanPham"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:scaleType="fitXY"
+        android:background="@drawable/bg_rounded_2"
+        android:src="@drawable/man" />
+
+    <TextView
+        android:id="@+id/txtItemTenSP"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Tên sản phẩm"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:maxLines="1" />
+
+    <TextView
+        android:id="@+id/txtItemGiaSP"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="000,000đ"
+        android:textColor="#FF5722"
+        android:textSize="13sp" />
+</LinearLayout>

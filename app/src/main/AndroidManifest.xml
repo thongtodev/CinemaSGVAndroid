@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission
+        android:name="android.permission.CAMERA"
+        tools:ignore="PermissionImpliesUnsupportedChromeOsHardware" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar">
+
+        <activity
+            android:name=".Activities.TicketDetailAdminActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.TicketManagementActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.SelectClusterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.AdminLichChieuActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.LichChieuFormActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.AddCinemaClusterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.AdminRoomListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.AdminCinemaClusterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+
+        <activity
+            android:name=".Activities.AdminRoomMap"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+
+        <activity
+            android:name=".Activities.QuanLyVoucherActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.QuanLySanPhamActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.QuanLyNews"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.QuanLyTinTuc"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.LichChieuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.ChiTietTinTuc"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.ThanhToan"
+            android:exported="false" />
+
+        <activity
+            android:name=".Activities.SeatSelection"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.QuenMatKhauActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.AccountsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.AdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.ThongTinTaiKhoanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.ThongTinTheThanhVienActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.ThongTinThayDoiMatKhauActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.DiemSGVActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.ChiTIetVoucherActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.ChiTietDoiUuDaiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.ChiTietSanPhamActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.DoiUuDaiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.ThanhVienSGVActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.SGVStoreActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.DangKyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.ThongTinPhim"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.QuanLyPhimActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.CuaHangLuuNiem"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.MemberActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.QuanLyLienHeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.PhanHoiChoUserActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".Activities.TraLoiLienHeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.LichSuGiaoDich"
+            android:exported="false" />
+
+        <activity
+            android:name=".Activities.LienHeUserActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.MyTicketActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.TicketDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+        <activity
+            android:name=".Activities.TrangChuActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

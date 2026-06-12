@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="horizontal"
+    android:padding="5dp"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/ivAnhPhim"
+        android:layout_width="100dp"
+        android:layout_height="120dp"
+        android:src="@drawable/p01"
+        android:scaleType="fitXY"/>
+    <LinearLayout
+        android:layout_width="0dp"
+        android:paddingStart="5dp"
+        android:layout_height="match_parent"
+        android:layout_weight="8"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/tvTenPhim"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:text="Phí phông"
+            android:maxLines="1"
+            android:textAllCaps="true"
+            android:textColor="#FF0000"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/tvNgonNgu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tiếng việt"
+            android:textAllCaps="false"
+            android:textColor="@color/black"
+            android:textSize="14sp"/>
+        <TextView
+            android:id="@+id/tvTheLoai"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thể loại"
+            android:maxLines="1"
+            android:textAllCaps="false"
+            android:textColor="@color/black"
+            android:textSize="14sp"/>
+        <TextView
+            android:id="@+id/tvNgayChieu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ngày chiếu"
+            android:textAllCaps="false"
+            android:textColor="@color/black"
+            android:textSize="14sp"/>
+        <TextView
+            android:id="@+id/tvThoiLuong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thời lượng"
+            android:textAllCaps="false"
+            android:textColor="@color/black"
+            android:textSize="14sp"/>
+        <TextView
+            android:id="@+id/tvDienVien"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Diễn viên"
+            android:textAllCaps="false"
+            android:textColor="@color/black"
+            android:maxLines="1"
+            android:textSize="14sp"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_weight="1">
+        <ImageButton
+            android:id="@+id/btnNext"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/navigate_next_24"/>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="EditTextCluster">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:background">#9B9999</item>
+        <item name="android:paddingHorizontal">16dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColorHint">#E8C9C4</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+</resources>

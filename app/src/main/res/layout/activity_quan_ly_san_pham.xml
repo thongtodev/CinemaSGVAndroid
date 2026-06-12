@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".Activities.AccountsActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_main_admin"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="10dp"
+        android:fitsSystemWindows="true"
+        app:contentInsetEnd="0dp"
+        app:contentInsetStart="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/backward"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:text="Quản Lý Sản Phẩm"
+                android:textAllCaps="false"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnSanPham"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="#D6D7D7"
+            android:textColor="@color/black"
+            android:text="Sản Phẩm" />
+
+        <Button
+            android:id="@+id/btnChiTietSanPham"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Chi Tiết Sản Phẩm" />
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/coreSP"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        tools:visibility="visible"
+        android:layout_weight="1"
+        android:visibility="gone"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/DangKy_TextView"
+                    android:text="Mã SP: "
+                    android:textColor="#29A4BF" />
+
+                <EditText
+                    android:id="@+id/edtMaSP"
+                    style="@style/DangKy_EditText"
+                    android:hint="Nhập mã sản phẩm" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/DangKy_TextView"
+                    android:text="Tên SP: "
+                    android:textColor="#29A4BF" />
+
+                <EditText
+                    android:id="@+id/edtTenSP"
+                    style="@style/DangKy_EditText"
+                    android:hint="Nhập tên sản phẩm"
+                    android:inputType="text" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/DangKy_TextView"
+                    android:text="Mô Tả SP: "
+                    android:textColor="#29A4BF" />
+
+                <EditText
+                    android:id="@+id/edtMoTaSP"
+                    style="@style/DangKy_EditText"
+                    android:layout_height="80dp"
+                    android:hint="Nhập mô tả"
+                    android:inputType="text"
+                    android:maxLines="5" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="10dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/DangKy_TextView"
+                    android:text="Loại SP: "
+                    android:textColor="#29A4BF" />
+
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="top"
+                    android:layout_weight="5"
+                    android:background="@drawable/border_no_bg"
+                    android:orientation="horizontal"
+                    android:paddingBottom="5dp">
+
+                    <RadioButton
+                        android:id="@+id/radSpecial"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textSize="10sp"
+                        android:layout_marginTop="5dp"
+                        android:checked="true"
+                        android:text="Special" />
+
+                    <RadioButton
+                        android:id="@+id/radPromotion"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginTop="5dp"
+                        android:textSize="10sp"
+                        android:text="Promotion" />
+                    <RadioButton
+                        android:id="@+id/radHotFood"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginTop="5dp"
+                        android:textSize="10sp"
+                        android:text="HotFood" />
+                    <RadioButton
+                        android:id="@+id/radGeneric"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginTop="5dp"
+                        android:textSize="10sp"
+                        android:text="Generic" />
+                </RadioGroup>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    style="@style/DangKy_TextView"
+                    android:text="Giá SP: "
+                    android:textColor="#29A4BF" />
+                <EditText
+                    android:id="@+id/edtGiaSP"
+                    style="@style/DangKy_EditText"
+                    android:hint="Nhập giá"
+                    android:inputType="number" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    style="@style/DangKy_TextView"
+                    android:text="Thành Phần: "
+                    android:textColor="#29A4BF" />
+                <EditText
+                    android:id="@+id/edtThanhPhanSP"
+                    style="@style/DangKy_EditText"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:hint="Thành phần" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    style="@style/DangKy_TextView"
+                    android:text="Chi Tiết SP: "
+                    android:textColor="#29A4BF" />
+                <EditText
+                    android:id="@+id/edtChiTietSP"
+                    style="@style/DangKy_EditText"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:drawableRight="@drawable/arrow_drop_down"
+                    android:hint="Chi tiết" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.2"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/DangKy_TextView"
+                            android:text="Chọn TP: "
+                            android:textColor="#29A4BF" />
+
+                        <EditText
+                            android:id="@+id/edtThanhPho"
+                            style="@style/DangKy_EditText"
+                            android:focusable="false"
+                            android:clickable="true"
+                            android:drawableRight="@drawable/arrow_drop_down"
+                            android:hint="Chọn Thành Phố:" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/DangKy_TextView"
+                            android:text="Quận:"
+                            android:textSize="13sp"
+                            android:textColor="#29A4BF" />
+
+                        <EditText
+                            android:id="@+id/edtQuan"
+                            style="@style/DangKy_EditText"
+                            android:focusable="false"
+                            android:clickable="true"
+                            android:drawableRight="@drawable/arrow_drop_down"
+                            android:hint="Chọn Quận:" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/DangKy_TextView"
+                            android:text="Chọn Rạp: "
+                            android:textColor="#29A4BF" />
+
+                        <EditText
+                            android:id="@+id/edtRap"
+                            style="@style/DangKy_EditText"
+                            android:focusable="false"
+                            android:clickable="true"
+                            android:drawableRight="@drawable/arrow_drop_down"
+                            android:hint="Chọn Rạp:" />
+                    </LinearLayout>
+
+                </LinearLayout>
+                <ImageView
+                    android:id="@+id/imgSanPham"
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="5dp"
+                    android:background="@drawable/bg_rounded_2"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/man" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/coreChiTietSP"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/DangKy_TextView"
+                    android:text="Mã Chi Tiết: "
+                    android:textColor="#29A4BF"
+                    android:textSize="12sp" />
+
+                <EditText
+                    android:id="@+id/edtMaChiTietSP"
+                    style="@style/DangKy_EditText"
+                    android:hint="Nhập mã chi tiết sản phẩm" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/DangKy_TextView"
+                    android:text="Tên Chi Tiết SP: "
+                    android:textColor="#29A4BF" />
+
+                <EditText
+                    android:id="@+id/edtTenChiTietSP"
+                    style="@style/DangKy_EditText"
+                    android:hint="Nhập tên sản phẩm"
+                    android:inputType="text" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.2"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            style="@style/DangKy_TextView"
+                            android:text="Size: "
+                            android:textColor="#29A4BF"
+                            android:textSize="12sp" />
+                        <EditText
+                            android:id="@+id/edtDungTichKichThuoc"
+                            style="@style/DangKy_EditText"
+                            android:hint="Dung tích/Kích thước"
+                            android:inputType="text" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            style="@style/DangKy_TextView"
+                            android:text="Chất liệu: "
+                            android:textColor="#29A4BF"
+                            android:textSize="11sp" />
+                        <EditText
+                            android:id="@+id/edtChatLieuSP"
+                            style="@style/DangKy_EditText"
+                            android:hint="Chất liệu"
+                            android:inputType="text" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            style="@style/DangKy_TextView"
+                            android:text="Chú Ý: "
+                            android:textColor="#29A4BF" />
+                        <EditText
+                            android:id="@+id/edtChuYSP"
+                            style="@style/DangKy_EditText"
+                            android:hint="Chú ý sản phẩm"
+                            android:inputType="text" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView
+                    android:id="@+id/imgChiTiet"
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="5dp"
+                    android:background="@drawable/bg_rounded_2"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/img_thuong_hieu" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvDanhSach"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnThem"
+            android:layout_width="0dp"
+            android:layout_height="35dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_buttons"
+            android:text="Thêm"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnSua"
+            android:layout_width="0dp"
+            android:layout_height="35dp"
+            android:layout_marginStart="3dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_buttons"
+            android:text="Sửa"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnXoa"
+            android:layout_width="0dp"
+            android:layout_height="35dp"
+            android:layout_marginStart="3dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_buttons"
+            android:text="Xóa"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnLamMoi"
+            android:layout_width="0dp"
+            android:layout_height="35dp"
+            android:layout_marginStart="3dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_buttons"
+            android:text="Làm mới"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

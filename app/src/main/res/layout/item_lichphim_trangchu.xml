@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="30dp"
+    android:orientation="horizontal">
+
+    <Button
+        android:id="@+id/btnSapChieu"
+        style="@style/TrangChu_button_LichChieu"
+        android:background="@drawable/bg_button_lichphim"
+        android:text="Sắp chiếu" />
+
+    <Button
+        android:id="@+id/btnDangChieu"
+        style="@style/TrangChu_button_LichChieu"
+        android:background="@drawable/bg_button_lichphim"
+        android:text="Đang chiếu" />
+
+
+    <Button
+        android:id="@+id/btnDacBiet"
+        style="@style/TrangChu_button_LichChieu"
+        android:background="@drawable/bg_button_lichphim"
+        android:text="Đặc biệt" />
+</LinearLayout>
